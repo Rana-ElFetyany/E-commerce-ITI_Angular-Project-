@@ -1,0 +1,16 @@
+<div class="slider-container">
+    <div class="slider-card">
+        <img [src]="imageUrls.urls[currentIndex]" alt="Slider Image" class="main-img">    
+        <div class="counter">
+            {{currentIndex + 1}} / {{imageUrls.urls.length}}
+        </div>
+    </div>
+
+    <div class="controls mt-3">
+        <button type="button" class="btn display-btn" (click)="startAutoPlay()">Display (Auto)</button>
+        <button type="button" class="btn stop-btn" (click)="stopAutoPlay()">Stop</button>
+        
+        <hr> <button class="btn prev" (click)="prevSlide()">Back</button>
+        <button class="btn next" (click)="nextSlide()">Next</button>
+    </div>
+</div>
